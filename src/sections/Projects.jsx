@@ -47,13 +47,13 @@ link: "#",
 github: "https://github.com/iyob2112/carzone_mobile.git",
 },
 {
-title: "Online Voting System",
-description:
-"A secure online voting application with authentication, candidate management, vote tracking, and real-time results.",
-image: "/projects/voting.png",
-tags: ["Android Studio", "Firebase", "Java"],
-link: "#",
-github: "#",
+  title: "Sofi Creative & Digital Marketing Website",
+  description:
+    "A modern, responsive digital marketing agency website featuring service pages, portfolio showcase, contact forms, smooth animations, and SEO-friendly design. Built to provide a professional online presence and enhance user engagement.",
+  image: "/projects/Sofi-portfolio.png", // Update with your screenshot/image
+  tags: ["React", "Tailwind CSS", "Vercel"],
+  link: "https://sofi-creative-and-digital-marketing.vercel.app/",
+  github: "https://github.com/iyob2112/sofi-portfolio.git", // Replace with your GitHub repository if it's public
 },
 ];
 
